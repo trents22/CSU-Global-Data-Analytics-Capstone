@@ -1,0 +1,118 @@
+             Model Information              
+
+Data Set                   WORK.ENGINE_TRAIN
+Response Variable          engine_condition 
+Number of Response Levels  2                
+Model                      binary logit     
+Optimization Technique     Fisher's scoring 
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                Response Profile                
+  Probability modeled is engine_condition='0'   
+
+Ordered Value  engine_condition  Total Frequency
+-------------  ----------------  ---------------
+            1  0                              12
+            2  1                              12
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+               Model Fit Statistics                
+
+Criterion  Intercept Only  Intercept and Covariates
+---------  --------------  ------------------------
+AIC                35.271                    21.879
+SC                 36.449                    24.235
+-2 Log L           33.271                    17.879
+
+      Testing Global Null Hypothesis: BETA=0      
+
+Test              Chi-Square        DF  Pr > ChiSq
+----------------  ----------  --------  ----------
+Likelihood Ratio     15.3925         1      <.0001
+Score                12.1940         1      0.0005
+Wald                  6.4563         1      0.0111
+
+                 Analysis of Maximum Likelihood Estimates                 
+
+Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+---------  --------  --------  --------------  ---------------  ----------
+Intercept         1    5.9620          2.3476           6.4499      0.0111
+rpm               1   -0.0079          0.0031           6.4563      0.0111
+
+                Odds Ratio Estimates                
+
+                          95% Wald Confidence Limits
+Effect    Point Estimate                            
+--------  --------------  ------------  ------------
+rpm                0.992         0.986         0.998
+
+Association of Predicted Probabilities and Observed Responses
+
+Percent Concordant      90.3  Somers' D     0.806
+Percent Discordant       9.7  Gamma         0.806
+Percent Tied             0.0  Tau-a         0.420
+Pairs                    144  c             0.903
+
+       Summary of Backward Selection        
+
+    Step  Effect    Variable      Pr > ChiSq
+--------  --------  ------------  ----------
+       1  Removed   oil_temp          0.6951
+       2  Removed   coolant_pres      0.6061
+       3  Removed   coolant_temp      0.4111
+       4  Removed   oil_pres          0.3225
+       5  Removed   fuel_pres         0.2662
+
+Variables Selected
+
+Variable
+--------
+rpm     
+
+-------------------------------
+|        | Predicted |        |
+|        |-----------|        |
+|        |     1     |  ALL   |
+|        |-----------+--------|
+|        |   Count   | Count  |
+|--------+-----------+--------|
+|Actual  |           |        |
+|--------|           |        |
+|0       |         12|      12|
+|--------+-----------+--------|
+|1       |         12|      12|
+-------------------------------
+
+                                Model Performance Metrics for Training Data (Event = 0)
+
+Sensitivity  Specificity  Accuracy
+      0.00%      100.00%    50.00%
+
+                                Model Performance Metrics for Training Data (Event = 0)
+
+                                Model Performance Metrics for Training Data (Event = 0)
+
+-------------------------------
+|        | Predicted |        |
+|        |-----------|        |
+|        |     1     |  ALL   |
+|        |-----------+--------|
+|        |   Count   | Count  |
+|--------+-----------+--------|
+|Actual  |           |        |
+|--------|           |        |
+|0       |          5|       5|
+|--------+-----------+--------|
+|1       |          5|       5|
+-------------------------------
+
+                               Model Performance Metrics for Validation Data (Event = 0)
+
+Sensitivity  Specificity  Accuracy
+      0.00%      100.00%    50.00%
+

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T07:45:00Z",
+  "_captured_run_id": "r_ff3217a5fb6b4f2b89024468aaf8d7a5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA engine_train",
+    "NOTE: Wrote engine_train (24 rows, 7 columns).",
+    "NOTE: OUTMODEL dataset engine_model written.",
+    "NOTE: PROC LOGISTIC scored 1 SCORE statement(s) from INMODEL=engine_model without refitting.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
