@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_cleaning_descriptive",
+  "source_file": "4_SAS Code-Data Cleaning and Descriptive Analytics.sas",
+  "source_blob_sha": "b3e48715daeb155455e0298d3f66ceebd0c014e3",
+  "source_commit": "7a32ce0ead743a1ae40489553ad6950103e76e73",
+  "notes": "Outlier removal (PROC-free DATA step _N_ delete) plus PROC MEANS (overall and by engine_condition), PROC CORR, PROC FREQ, and PROC UNIVARIATE with histograms, exactly as written; MIS581.ENGINE libname replaced with a 30-row inline DATALINES sample matching the real dataset's six IoT sensor variables (rpm, oil_pres, fuel_pres, coolant_pres, oil_temp, coolant_temp) plus engine_condition, values synthesized (not copied) in the same ranges as the public Kaggle source; the two hardcoded _N_ outlier row numbers were adjusted to fit the 30-row sample."
+}

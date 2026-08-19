@@ -1,0 +1,95 @@
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA engine_train
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: Read 24 rows from DATALINES.
+NOTE: Wrote engine_train (24 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA engine_validation
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote engine_validation (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=engine_train
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: OUTMODEL dataset engine_model written.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC LOGISTIC data=engine_validation
+
+NOTE: SCORE output dataset pred_train written with 24 observations.
+NOTE: PROC LOGISTIC scored 1 SCORE statement(s) from INMODEL=engine_model without refitting.
+NOTE: DATA pred_train
+
+
+NOTE: Read 24 rows from pred_train.
+NOTE: Wrote pred_train (24 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TABULATE
+NOTE: DATA confusion_train
+
+
+NOTE: Read 24 rows from pred_train.
+NOTE: Wrote confusion_train (24 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset stats_train has 1 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA metrics_train
+
+
+NOTE: Read 1 rows from stats_train.
+NOTE: Wrote metrics_train (1 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=metrics_train
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: PROC LOGISTIC data=metrics_train
+
+NOTE: SCORE output dataset pred_validation written with 10 observations.
+NOTE: PROC LOGISTIC scored 1 SCORE statement(s) from INMODEL=engine_model without refitting.
+NOTE: DATA pred_validation
+
+
+NOTE: Read 10 rows from pred_validation.
+NOTE: Wrote pred_validation (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC TABULATE
+NOTE: DATA confusion_validation
+
+
+NOTE: Read 10 rows from pred_validation.
+NOTE: Wrote confusion_validation (10 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset stats_validation has 1 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: DATA metrics_validation
+
+
+NOTE: Read 1 rows from stats_validation.
+NOTE: Wrote metrics_validation (1 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=metrics_validation
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

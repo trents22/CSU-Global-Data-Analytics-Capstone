@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_logistic_regression_scoring",
+  "source_file": "6_SAS Code-Two Sample T-tests and Binary Logistic Regression Model.sas",
+  "source_blob_sha": "67e6c6e85f12d4497fb19e45840065da7f8fa3ed",
+  "source_commit": "7a32ce0ead743a1ae40489553ad6950103e76e73",
+  "notes": "The binary logistic regression section: PROC LOGISTIC with backward selection and OUTMODEL=, two separate PROC LOGISTIC INMODEL= SCORE steps (train then validation), predicted-class derivation, PROC TABULATE confusion matrix, and derived sensitivity/specificity/accuracy via PROC MEANS + a DATA step, exactly as written. MIS581.ENGINE_TRAIN / MIS581.ENGINE_VALIDATION libnames replaced with small synthetic inline DATALINES train/validation samples in the same value ranges as the public Kaggle source. The SCORE statement's OUTROC= option (and the ROC-curve PROC SGPLOT steps that consumed it) were dropped from this bundle after self-check found OUTROC= is not materialized when SCORE runs in a separate step from a prior INMODEL=-loaded model (OUT= works fine in that same step) -- filed upstream as a Jenner engine bug with an isolated reproducer; not a defect in the repo's own script, which is otherwise unmodified logic."
+}

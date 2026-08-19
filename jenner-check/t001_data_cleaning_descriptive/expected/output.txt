@@ -1,0 +1,412 @@
+ Variable                Mean         Std Dev         Minimum          Maximum          Median   N Miss
+ ------------------------------------------------------------------------------------------------------
+ rpm              763.8285714     387.6989973     160.7000000     1396.9000000     669.0000000        0
+ oil_pres           2.1281250       1.4420157       0.1123000        4.8614000       1.9701500        0
+ fuel_pres          8.5538393       5.0462247       1.0984000       15.9803000       7.8878000        0
+ coolant_pres       1.8621393       1.2248301       0.1417000        4.0823000       1.7954500        0
+ oil_temp          76.2045643       3.4317061      72.4447000       84.1455000      75.0602500        0
+ coolant_temp      76.5323857       7.5937227      63.8689000       89.0498000      76.2769000        0
+ ------------------------------------------------------------------------------------------------------
+
+                                               Analysis Variable : rpm
+
+                      N
+engine_condition    Obs              Mean          Std Dev          Minimum           Maximum            Median  N Miss
+-----------------------------------------------------------------------------------------------------------------------
+0                    14       444.1142857      183.7934119      160.7000000       697.3000000       515.6500000       0
+1                    14      1083.5428571      241.3362344      621.2000000      1396.9000000      1110.0000000       0
+-----------------------------------------------------------------------------------------------------------------------
+
+                                             Analysis Variable : oil_pres
+
+                             N
+       engine_condition    Obs           Mean        Std Dev        Minimum        Maximum         Median  N Miss
+       ----------------------------------------------------------------------------------------------------------
+       0                    14      0.9099357      0.6129096      0.1123000      1.8653000      0.8850000       0
+       1                    14      3.3463143      0.8641985      2.0750000      4.8614000      3.3409000       0
+       ----------------------------------------------------------------------------------------------------------
+
+                                            Analysis Variable : fuel_pres
+
+                           N
+     engine_condition    Obs            Mean        Std Dev        Minimum         Maximum          Median  N Miss
+     -------------------------------------------------------------------------------------------------------------
+     0                    14       4.0889071      2.0763608      1.0984000       7.0904000       3.9252000       0
+     1                    14      13.0187714      2.3744550      8.6852000      15.9803000      13.2213000       0
+     -------------------------------------------------------------------------------------------------------------
+
+                                           Analysis Variable : coolant_pres
+
+                             N
+       engine_condition    Obs           Mean        Std Dev        Minimum        Maximum         Median  N Miss
+       ----------------------------------------------------------------------------------------------------------
+       0                    14      0.7657429      0.3955277      0.1417000      1.4624000      0.7640500       0
+       1                    14      2.9585357      0.6084978      2.1285000      4.0823000      3.0598500       0
+       ----------------------------------------------------------------------------------------------------------
+
+                                             Analysis Variable : oil_temp
+
+                           N
+     engine_condition    Obs            Mean        Std Dev         Minimum         Maximum          Median  N Miss
+     --------------------------------------------------------------------------------------------------------------
+     0                    14      73.7638214      1.0146834      72.4447000      76.0921000      73.5982500       0
+     1                    14      78.6453071      3.2555454      75.0057000      84.1455000      77.4371000       0
+     --------------------------------------------------------------------------------------------------------------
+
+                                           Analysis Variable : coolant_temp
+
+                           N
+     engine_condition    Obs            Mean        Std Dev         Minimum         Maximum          Median  N Miss
+     --------------------------------------------------------------------------------------------------------------
+     0                    14      70.3055143      4.1501880      63.8689000      77.1436000      69.7634500       0
+     1                    14      82.7592571      4.3620929      75.6874000      89.0498000      84.1527500       0
+     --------------------------------------------------------------------------------------------------------------
+
+   Pearson Correlation Coefficients, N = 28
+                 rpm  oil_pres  fuel_pres  coolant_pres  oil_temp  coolant_temp
+--------  --------  --------  --------  --------  --------  --------
+rpm        1.00000   0.76992   0.71234   0.81870   0.68458   0.70912
+oil_pres   0.76992   1.00000   0.79182   0.80268   0.57592   0.66204
+fuel_pres   0.71234   0.79182   1.00000   0.88159   0.66797   0.66946
+coolant_pres   0.81870   0.80268   0.88159   1.00000   0.62731   0.71437
+oil_temp   0.68458   0.57592   0.66797   0.62731   1.00000   0.62603
+coolant_temp   0.70912   0.66204   0.66946   0.71437   0.62603   1.00000
+engine_condition    Frequency    Percent
+-----------------------------------------
+0                          14     50.00
+1                          14     50.00
+                                                     Variable:  rpm
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                      763.828571    Sum Observations        21387.200000
+Std Deviation             387.698997    Variance               150310.512487
+Skewness                    0.156917    Kurtosis                   -1.165286
+Uncorrected SS        20394538.260000    Corrected SS          4058383.837143
+Coeff Variation            50.757331    Std Error Mean             73.268224
+
+            Basic Statistical Measures            
+
+Location              Variability                 
+--------  ----------  -------------  -------------
+Mean      763.828571  Std Deviation     387.698997
+Median    669.000000  Variance       150310.512487
+Mode               .  Range            1236.200000
+
+Quantiles (Definition 5)
+
+Quantile       Estimate
+----------  -----------
+0% Min       160.700000
+1%           160.700000
+5%           210.300000
+10%          275.300000
+25% Q1       515.650000
+50% Median   669.000000
+75% Q3      1110.000000
+90%         1302.400000
+95%         1391.600000
+99%         1396.900000
+100% Max    1396.900000
+
+           Extreme Observations            
+
+       Lowest                Highest
+     Value       Obs        Value       Obs
+----------  --------  -----------  --------
+160.700000        20  1263.500000         6
+210.300000        15  1301.100000        12
+275.300000         7  1302.400000        21
+275.900000        26  1391.600000        10
+276.000000        11  1396.900000        16
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   10.4251    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                  Variable:  oil_pres
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        2.128125    Sum Observations           59.587500
+Std Deviation               1.442016    Variance                    2.079409
+Skewness                    0.282765    Kurtosis                   -0.988382
+Uncorrected SS            182.953696    Corrected SS               56.144048
+Coeff Variation            67.759914    Std Error Mean              0.272515
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      2.128125  Std Deviation  1.442016
+Median    1.970150  Variance       2.079409
+Mode             .  Range          4.749100
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.112300
+1%          0.112300
+5%          0.161000
+10%         0.265200
+25% Q1      0.885000
+50% Median  1.970150
+75% Q3      3.340900
+90%         3.920000
+95%         4.840800
+99%         4.861400
+100% Max    4.861400
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.112300         4  3.764900        25
+0.161000        11  3.855600         6
+0.265200         2  3.920000        10
+0.343900        22  4.840800        21
+0.461800        28  4.861400        18
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.809193    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                  Variable:  fuel_pres
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        8.553839    Sum Observations          239.507500
+Std Deviation               5.046225    Variance                   25.464384
+Skewness                    0.054027    Kurtosis                   -1.484078
+Uncorrected SS           2736.247033    Corrected SS              687.538371
+Coeff Variation            58.993682    Std Error Mean              0.953647
+
+         Basic Statistical Measures         
+
+Location            Variability             
+--------  --------  -------------  ---------
+Mean      8.553839  Std Deviation   5.046225
+Median    7.887800  Variance       25.464384
+Mode             .  Range          14.881900
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min       1.098400
+1%           1.098400
+5%           1.227000
+10%          1.783500
+25% Q1       3.925200
+50% Median   7.887800
+75% Q3      13.221300
+90%         15.484100
+95%         15.768600
+99%         15.980300
+100% Max    15.980300
+
+         Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs      Value       Obs
+--------  --------  ---------  --------
+1.098400         7  14.893700         6
+1.227000        28  15.006800        18
+1.783500         9  15.484100        27
+2.501200        17  15.768600        16
+2.865900        11  15.980300        14
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.969609    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                Variable:  coolant_pres
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                        1.862139    Sum Observations           52.139900
+Std Deviation               1.224830    Variance                    1.500209
+Skewness                    0.203066    Kurtosis                   -1.420532
+Uncorrected SS            137.597392    Corrected SS               40.505636
+Coeff Variation            65.775428    Std Error Mean              0.231471
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      1.862139  Std Deviation  1.224830
+Median    1.795450  Variance       1.500209
+Mode             .  Range          3.940600
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      0.141700
+1%          0.141700
+5%          0.199200
+10%         0.425900
+25% Q1      0.764050
+50% Median  1.795450
+75% Q3      3.059850
+90%         3.553800
+95%         3.689800
+99%         4.082300
+100% Max    4.082300
+
+         Extreme Observations         
+
+      Lowest             Highest
+   Value       Obs     Value       Obs
+--------  --------  --------  --------
+0.141700         2  3.213100        27
+0.199200        26  3.232100         6
+0.425900         7  3.553800        10
+0.467800        13  3.689800        23
+0.474800        11  4.082300        16
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.044801    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                  Variable:  oil_temp
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                       76.204564    Sum Observations         2133.727800
+Std Deviation               3.431706    Variance                   11.776607
+Skewness                    1.104468    Kurtosis                    0.169406
+Uncorrected SS         162917.765680    Corrected SS              317.968377
+Coeff Variation             4.503282    Std Error Mean              0.648531
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      76.204564  Std Deviation   3.431706
+Median    75.060250  Variance       11.776607
+Mode              .  Range          11.700800
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      72.444700
+1%          72.444700
+5%          72.707000
+10%         72.780900
+25% Q1      73.598250
+50% Median  75.060250
+75% Q3      77.437100
+90%         82.364700
+95%         83.428500
+99%         84.145500
+100% Max    84.145500
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+72.444700        15  80.005900        18
+72.707000         7  82.045700         6
+72.780900        17  82.364700         1
+72.847000        24  83.428500        10
+73.143800         9  84.145500        12
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  117.5033    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
+
+                                                Variable:  coolant_temp
+
+                                                        Moments
+
+N                                 28    Sum Weights                       28
+Mean                       76.532386    Sum Observations         2142.906800
+Std Deviation               7.593723    Variance                   57.664625
+Skewness                    0.026878    Kurtosis                   -1.278007
+Uncorrected SS         165558.714642    Corrected SS             1556.944874
+Coeff Variation             9.922234    Std Error Mean              1.435079
+
+         Basic Statistical Measures          
+
+Location             Variability             
+--------  ---------  -------------  ---------
+Mean      76.532386  Std Deviation   7.593723
+Median    76.276900  Variance       57.664625
+Mode              .  Range          25.180900
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      63.868900
+1%          63.868900
+5%          65.332200
+10%         66.370500
+25% Q1      69.763450
+50% Median  76.276900
+75% Q3      84.152750
+90%         86.640000
+95%         86.769300
+99%         89.049800
+100% Max    89.049800
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+63.868900        20  85.810800        16
+65.332200         4  86.409000        21
+66.370500        24  86.640000        10
+67.169600         7  86.769300        27
+68.691800         9  89.049800         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  53.32975    Pr > |t|    <.0001
+                                    Sign           M        14    Pr >= |M|   <.0001
+                                    Signed Rank    S       203    Pr >= |S|   <.0001
+
